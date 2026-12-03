@@ -1,0 +1,10 @@
+[
+    {
+        "package": "img.matching",
+        "url": "https://github.com/BiocFM/img.matching"
+    },
+    {
+        "package": "fomo",
+        "url": "https://github.com/BiocFM/fomo"
+    }
+]
